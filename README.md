@@ -75,7 +75,7 @@ npm install
 
 3. Create a `.env` file in `server/` with your credentials:
 ```env
-MONGO_URI=mongodb+srv://username:password@cluster0.xxxxx.mongodb.net/?retryWrites=true&w=majority
+MONGO_URI=your-mongo_uri
 PORT=6000
 NODE_ENV=development
 JWT_SECRET=your-secret-key-here
